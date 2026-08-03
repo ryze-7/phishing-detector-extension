@@ -1,2 +1,3 @@
 *.csv
 screenshots/
+.DS_Store
